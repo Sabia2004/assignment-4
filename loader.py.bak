@@ -1,0 +1,50 @@
+import os
+import json
+import pandas as pd
+from dotenv import load_dotenv
+from supabase import create_client
+
+load_dotenv()
+SUPA_URL = os.getenv("SUPABASE_URL")
+SUPA_KEY = os.getenv("SUPABASE_KEY")
+TABLE = os.getenv("SUPABASE_TABLE", "documents")
+
+if not SUPA_URL or not SUPA_KEY:
+    raise RuntimeError("Set SUPABASE_URL and SUPABASE_KEY in your .env")
+
+supabase = create_client(SUPA_URL, SUPA_KEY)
+
+def load_json(path="data/structured.json"):
+    with open(path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data
+
+def normalize_records(records):
+    # Ensure every record has expected columns
+    normalized = []
+    for r in records:
+        rec = {
+            "id": r.get("id"),
+            "title": r.get("title"),
+            "section": r.get("section"),
+            "summary": r.get("summary"),
+            "key_points": json.dumps(r.get("key_points") or []),  
+            "source_url": r.get("source_url"),
+            "extracted_at": r.get("extracted_at")
+        }
+        normalized.append(rec)
+    return normalized
+
+if __name__ == "__main__":
+    records = load_json()
+    rows = normalize_records(records)
+    df = pd.DataFrame(rows)
+    df["updated_at"] = pd.Timestamp.utcnow()
+
+    print("Preview dataframe:")
+    print(df.head())
+
+    for row in df.to_dict(orient="records"):
+        res = supabase.table(TABLE).upsert(row).execute()
+        print("Upserted id=", row.get("id"))
+    print("Done upserting", len(df), "rows.")

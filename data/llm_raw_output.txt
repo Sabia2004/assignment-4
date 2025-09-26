@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "REMOVE MAKEUP",
+    "summary": "Use a cleansing balm, cleansing oil, or makeup wipes to remove makeup.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "CLEANSE",
+    "summary": "Use a pH-balanced gel or foam cleanser suitable for your skin type.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 3,
+    "title": "EXFOLIATE PROPERLY",
+    "summary": "Use a physical or chemical exfoliator 1-2 times a week according to your needs.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 4,
+    "title": "TONER",
+    "summary": "Apply toner according to your skin type and needs, using only 5-6 drops.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 5,
+    "title": "ESSENCE",
+    "summary": "Prep your skin with a layer of essence to better absorb serums and moisture.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "SERUM/BOOSTER/AMPULE",
+    "summary": "Use boosters to address specific skincare needs, such as hydration, smoothing, or firming.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 7,
+    "title": "SHEET MASK",
+    "summary": "Apply a sheet mask to add extra nutrition and hydration to your skin depending on preference.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 8,
+    "title": "EYE CREAM",
+    "summary": "Apply cream gently around the eyes using a tapping motion. A little goes a long way.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 9,
+    "title": "MOISTURIZE",
+    "summary": "Add a pea-sized amount of moisturizer to your skin and emulsify well before applying.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "SUN CREAM",
+    "summary": "Protect your skin from UV rays with sun cream, even if you will stay indoors.",
+    "source_file": "KOREAN_10_STEP_SKIN_CARE",
+    "extracted_at": "2023-10-11T12:00:00Z"
+  }
+]
